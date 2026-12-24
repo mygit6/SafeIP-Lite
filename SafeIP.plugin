@@ -8,5 +8,4 @@ ipapiKey = input,type=string,tag=ipapi.is 查询密钥,desc=建议使用仅查�
 abuseKey = input,type=string,tag=AbuseIPDB API Key,desc=个人免费 API Key
 
 [Script]
-[Script]
 generic then script("https://raw.githubusercontent.com/mygit6/SafeIP-Lite/main/SafeIP.js", {${ipapiKey}, ${abuseKey}}) with timeout=20, tag="IP质量检测"
