@@ -1,0 +1,11 @@
+#!name = SafeIP Lite
+#!desc = V1.1.0 手动检测节点出口 IP 信誉，含 Net.Coffee 交叉验证；无后台任务
+#!author = SafeIP
+#!tag = IP检测,工具
+
+[Argument]
+ipapiKey = input,type=string,tag=ipapi.is 查询密钥,desc=建议使用仅查询权限的 ro_ 密钥
+abuseKey = input,type=string,tag=AbuseIPDB API Key,desc=个人免费 API Key
+
+[Script]
+generic then script("SafeIP.js", {${ipapiKey}, ${abuseKey}}) with timeout=20, tag="SafeIP IP质量检测"
