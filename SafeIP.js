@@ -149,7 +149,7 @@
         request(abuseURL, {
           "Key": abuseKey,
           "Accept": "application/json"
-        }, nodeName, "AbuseIPDB", 5).then(function (data) {
+        }, nodeName, "AbuseIPDB", 5000).then(function (data) {
           return { data: data, error: null };
         }).catch(function (error) {
           return { data: null, error: error };
